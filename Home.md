@@ -20,4 +20,4 @@ User stories and the acceptance criteria
 
 https://github.com/brandonlaursen/SpaceNote/wiki/Challenges
 ## [Challenges](https://github.com/brandonlaursen/SpaceNote/wiki/Challenges)
-A place to document to challenges throughout developlment
+A place to document to challenges throughout development

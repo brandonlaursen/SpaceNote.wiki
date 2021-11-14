@@ -11,3 +11,7 @@ A visualization of the relationship between data.
 
 ## [API-Documentation](https://github.com/brandonlaursen/SpaceNote/wiki/API-Documentation)
 Backend Routes
+
+
+## [Frontend-Routes](https://github.com/brandonlaursen/SpaceNote/wiki/Frontend-Routes)
+Frontend-Routes

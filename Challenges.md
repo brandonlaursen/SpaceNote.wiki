@@ -1,1 +1,1 @@
-TBD
+A place to document road blocks and challenges as well as how I overcome them.

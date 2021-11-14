@@ -17,3 +17,7 @@ Frontend-Routes
 
 ## [User-Stories](https://github.com/brandonlaursen/SpaceNote/wiki/User-Stories)
 User stories and the acceptance criteria
+
+https://github.com/brandonlaursen/SpaceNote/wiki/Challenges
+## [Challenges](https://github.com/brandonlaursen/SpaceNote/wiki/Challenges)
+A place to document to challenges throughout developlment

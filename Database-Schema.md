@@ -20,7 +20,7 @@ title         | varchar(25)   | not null,     |
 bannerPicUrl  | varchar       | not null      |
 createdAt     | timestamp     | not null      |
 updatedAt     | timestamp     | not null      |
-* ### `userId` references `Users` Table
+### `userId` references `Users` Table
 
 ## `Notes`
 Column Type   | Data type     | Details       |
@@ -32,7 +32,7 @@ title         | varchar(25)   | not null,     |
 content       | varchar       | not null      |
 createdAt     | timestamp     | not null      |
 updatedAt     | timestamp     | not null      |
-* ### `userId` references `Users` Table
-* ### `notebookId` references `Notebooks` Table
+### `userId` references `Users` Table
+### `notebookId` references `Notebooks` Table
 
 

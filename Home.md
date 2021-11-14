@@ -5,3 +5,6 @@ The mind can often be as vast and limitless as space. This is where SpaceNote co
 
 ## [Feature List](https://github.com/brandonlaursen/SpaceNote/wiki/Features)
 List of SpaceNote features.
+
+## [Database Schema](https://github.com/brandonlaursen/SpaceNote/wiki/Database-Schema)
+A visualization of the relationship between data.

@@ -8,10 +8,10 @@
 ![](https://i.postimg.cc/yNKqpsLS/Screen-Shot-2021-11-15-at-5-22-38-PM.png)
 
 # Notebooks Page
-![](https://i.postimg.cc/nc96HC5D/Screen-Shot-2021-11-15-at-5-14-58-PM.png)
+![](https://i.postimg.cc/CK82gtQp/Screen-Shot-2021-11-15-at-5-52-34-PM.png)
 
 # Notes Page
-![](https://i.postimg.cc/CK82gtQp/Screen-Shot-2021-11-15-at-5-52-34-PM.png)
+![](https://i.postimg.cc/NfTBdJQS/Screen-Shot-2021-11-15-at-5-18-33-PM.png)
 
 # Home Page
 ![](https://i.postimg.cc/90gR1xVr/Screen-Shot-2021-11-15-at-5-42-37-PM.png)

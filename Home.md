@@ -21,6 +21,5 @@ User stories and the acceptance criteria
 ## [Challenges](https://github.com/brandonlaursen/SpaceNote/wiki/Challenges)
 A place to document to challenges throughout development
 
-https://github.com/brandonlaursen/SpaceNote/wiki/Wireframe
 ## [Wireframe](https://github.com/brandonlaursen/SpaceNote/wiki/Wireframe)
 Wireframe

@@ -19,14 +19,13 @@
 * Logged in users will be able to update a note
 * Logged in users will be able to delete a note
 
-
-# Bonus Features
 ## 4. Search for notes or notebooks
 * Logged in users will be able search for specific notes or notebooks
 
 ## 5. Swap between Light and Dark Mode
 * Logged in users will be able choose between a light or dark mode theme
 
+# Bonus Features
 
 ## 6. Change Profile picture
 * Logged in users will be able change their profile pictures

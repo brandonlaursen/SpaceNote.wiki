@@ -10,7 +10,6 @@
 * Logged in users will be able to read a notebook
 * Logged in users will be able to update a notebook
 * Logged in users will be able to delete a notebook
-* Logged in users will be able change the banner of their notebook
 
 
 ## 3. Create Notes
